@@ -6,9 +6,11 @@
 
 | 插件 | 功能 | 安装版 | 直跑版 |
 | --- | --- | --- | --- |
-| [TopoGun Bridge 3.1](./topogun-bridge/) | Maya ↔ TopoGun 3 参考模型发送、拓扑取回及导出监测。 | [下载 ZIP](https://raw.githubusercontent.com/bluejain/Maya-Plugins/main/topogun-bridge/BlueTG_3_1.zip) | [下载 PY](https://raw.githubusercontent.com/bluejain/Maya-Plugins/main/topogun-bridge/BlueTG3_1.py) |
+| [TopoGun Bridge 3.2](./topogun-bridge/) | Maya ↔ TopoGun 3 参考模型发送、拓扑取回及导出监测。 | [下载 ZIP](https://raw.githubusercontent.com/bluejain/Maya-Plugins/main/topogun-bridge/BlueTG_3_2.zip) | [下载 PY](https://raw.githubusercontent.com/bluejain/Maya-Plugins/main/topogun-bridge/BlueTG3_2.py) |
 | [Blue 云台 12.0.0](./blue-workbench/) | 把常用 Maya 工具窗口组织到同一画布，保存和恢复工作布局。 | [下载 ZIP](https://raw.githubusercontent.com/bluejain/Maya-Plugins/main/blue-workbench/BlueWorkbench-v12.0.0.zip) | [下载 PY](https://raw.githubusercontent.com/bluejain/Maya-Plugins/main/blue-workbench/BlueWorkbench_v12.py) |
 | [全能管家 8.3.1](./asset-guardian/) | 模型检查、备份、材质贴图、UV 清理与导出准备。 | [下载 ZIP](https://raw.githubusercontent.com/bluejain/Maya-Plugins/main/asset-guardian/Blue_AssetGuardian_8.3.1.zip) | [下载 PY](https://raw.githubusercontent.com/bluejain/Maya-Plugins/main/asset-guardian/全能管家8.3.1.py) |
+
+**TopoGun Bridge 3.1 历史版本**　[一键安装 ZIP](https://raw.githubusercontent.com/bluejain/Maya-Plugins/main/topogun-bridge/BlueTG_3_1.zip) · [单文件直跑 PY](https://raw.githubusercontent.com/bluejain/Maya-Plugins/main/topogun-bridge/BlueTG3_1.py)
 
 ## 使用方法
 
